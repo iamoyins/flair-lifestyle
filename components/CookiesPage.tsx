@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Cookie, ChevronDown, Toggle2 } from 'lucide-react';
+import { Cookie, ChevronDown } from 'lucide-react';
 import Navbar from './Navbar';
 import Footer from './Footer';
 
